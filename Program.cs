@@ -25,7 +25,6 @@ namespace ConsoleApplication1
                     break;
                 case "D":
                     Console.WriteLine("Результат:");
-                    Console.WriteLine(first / second);
                     break;
             }
 
@@ -52,3 +51,4 @@ namespace ConsoleApplication1
        
     }
 }
+
